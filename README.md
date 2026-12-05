@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Phạm Duy Linh 👋
 
-<!--
-**duylinh-pham/duylinh-pham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student (Advanced Program) based in Vietnam,
+interested in **analog IC design**, **embedded systems** and **Python automation**.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- **Languages:** Python, C
+- **IC design:** Bandgap reference design, circuit simulation
+- **Tools:** Git, LaTeX, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Featured projects
+- **Bandgap Voltage Reference** – analog IC design for a chip design contest *(coming soon)*
+- **Yield Defect Dashboard** – Python tool generating interactive HTML dashboards *(coming soon)*
+
+## 📫 Contact
+- Email: your-email@example.com
